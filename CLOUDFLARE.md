@@ -4,7 +4,7 @@ The MCFCBot legal site is a static Cloudflare Pages project connected to `rbiddu
 
 Use these build settings:
 
-- Production branch: `master`
+- Production branch: `main`
 - Build command: `exit 0`
 - Build output: `public`
 - Root directory: leave blank
